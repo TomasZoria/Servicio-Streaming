@@ -1,0 +1,47 @@
+#include <iostream>
+#include "App.h"
+using namespace std;
+
+App::App(){
+  _cantidadOpciones = 1;
+}
+void App::run(){
+  int opcion;
+
+  do{
+    system("cls");
+    opcion = seleccionOpcion();
+    system("cls");
+    ejecutarOpcion(opcion);
+    system("pause");
+  }while(opcion != 0);
+}
+
+void App::mostrarOpciones(){
+  cout << "===== MENU PRINCIPAL =====" << endl;
+  cout << "1- PELICULAS "<<endl;
+  cout << "==========================" << endl;
+  cout << "0- Salir "<<endl;
+}
+
+int App::seleccionOpcion(){
+  int opcion;
+  mostrarOpciones();
+  cout << "==========================" << endl;
+  cout << "Opcion: ";
+  cin >> opcion;
+
+  while(opcion < 0 || opcion > _cantidadOpciones){
+    cout << "Opcion incorrecta..."<<endl;
+    cout << "Opcion: ";
+    cin >> opcion;
+  }
+  return opcion;
+}
+void App::ejecutarOpcion(int opcion){
+  switch(opcion){
+  case 1:
+    _peliculaMenu.mostrar();
+
+  }
+}

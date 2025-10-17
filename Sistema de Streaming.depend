@@ -1,0 +1,64 @@
+# depslib dependency file v1.0
+1760732502 source:c:\users\panch\desktop\aaaaaawidawjiod\cursada\sistema de streaming\fecha.cpp
+	<iostream>
+	"Fecha.h"
+
+1760732482 c:\users\panch\desktop\aaaaaawidawjiod\cursada\sistema de streaming\fecha.h
+	<string>
+
+1760732980 source:c:\users\panch\desktop\aaaaaawidawjiod\cursada\sistema de streaming\main.cpp
+	<iostream>
+	"App.h"
+
+1760693905 source:c:\users\panch\desktop\aaaaaawidawjiod\cursada\sistema de streaming\tiempo.cpp
+	<iostream>
+	"Tiempo.h"
+
+1760732303 c:\users\panch\desktop\aaaaaawidawjiod\cursada\sistema de streaming\tiempo.h
+	<string>
+
+1760736590 source:c:\users\panch\desktop\aaaaaawidawjiod\cursada\sistema de streaming\pelicula.cpp
+	<cstring>
+	"Pelicula.h"
+
+1760735667 c:\users\panch\desktop\aaaaaawidawjiod\cursada\sistema de streaming\pelicula.h
+	"Fecha.h"
+	"Tiempo.h"
+
+1760737917 source:c:\users\panch\desktop\aaaaaawidawjiod\cursada\sistema de streaming\peliculaarchivo.cpp
+	"PeliculaArchivo.h"
+
+1760737927 c:\users\panch\desktop\aaaaaawidawjiod\cursada\sistema de streaming\peliculaarchivo.h
+	<string>
+	"Pelicula.h"
+
+1760520033 source:c:\users\panch\desktop\aaaaaawidawjiod\cursada\sistema de streaming\utilidades.cpp
+	"Utilidades.h"
+	<iostream>
+
+1760520497 c:\users\panch\desktop\aaaaaawidawjiod\cursada\sistema de streaming\utilidades.h
+	<string>
+
+1760740077 source:c:\users\panch\desktop\aaaaaawidawjiod\cursada\sistema de streaming\peliculamanager.cpp
+	<iostream>
+	"PeliculaManager.h"
+	"Utilidades.h"
+
+1760740192 c:\users\panch\desktop\aaaaaawidawjiod\cursada\sistema de streaming\peliculamanager.h
+	"PeliculaArchivo.h"
+
+1760731284 c:\users\panch\desktop\aaaaaawidawjiod\cursada\sistema de streaming\app.h
+	"PeliculaMenu.h"
+
+1760737140 c:\users\panch\desktop\aaaaaawidawjiod\cursada\sistema de streaming\peliculamenu.h
+	"PeliculaManager.h"
+
+1760740131 source:c:\users\panch\desktop\aaaaaawidawjiod\cursada\sistema de streaming\peliculamenu.cpp
+	<iostream>
+	"PeliculaMenu.h"
+	"Utilidades.h"
+
+1760731360 source:c:\users\panch\desktop\aaaaaawidawjiod\cursada\sistema de streaming\app.cpp
+	<iostream>
+	"App.h"
+

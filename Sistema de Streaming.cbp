@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="Sistema de Streaming" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Option virtualFolders="Peliculas/;Utilidades/" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/Sistema de Streaming" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+					<Add directory="../Sistema de Streaming" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/Sistema de Streaming" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+					<Add directory="../Sistema de Streaming" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-fexceptions" />
+		</Compiler>
+		<Unit filename="App.cpp" />
+		<Unit filename="App.h" />
+		<Unit filename="Fecha.cpp">
+			<Option virtualFolder="Utilidades/" />
+		</Unit>
+		<Unit filename="Fecha.h">
+			<Option virtualFolder="Utilidades/" />
+		</Unit>
+		<Unit filename="Pelicula.cpp">
+			<Option virtualFolder="Peliculas/" />
+		</Unit>
+		<Unit filename="Pelicula.h">
+			<Option virtualFolder="Peliculas/" />
+		</Unit>
+		<Unit filename="PeliculaArchivo.cpp">
+			<Option virtualFolder="Peliculas/" />
+		</Unit>
+		<Unit filename="PeliculaArchivo.h">
+			<Option virtualFolder="Peliculas/" />
+		</Unit>
+		<Unit filename="PeliculaManager.cpp">
+			<Option virtualFolder="Peliculas/" />
+		</Unit>
+		<Unit filename="PeliculaManager.h">
+			<Option virtualFolder="Peliculas/" />
+		</Unit>
+		<Unit filename="PeliculaMenu.cpp">
+			<Option virtualFolder="Peliculas/" />
+		</Unit>
+		<Unit filename="PeliculaMenu.h">
+			<Option virtualFolder="Peliculas/" />
+		</Unit>
+		<Unit filename="Tiempo.cpp">
+			<Option virtualFolder="Utilidades/" />
+		</Unit>
+		<Unit filename="Tiempo.h">
+			<Option virtualFolder="Utilidades/" />
+		</Unit>
+		<Unit filename="Utilidades.cpp">
+			<Option virtualFolder="Utilidades/" />
+		</Unit>
+		<Unit filename="Utilidades.h">
+			<Option virtualFolder="Utilidades/" />
+		</Unit>
+		<Unit filename="main.cpp" />
+		<Extensions>
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>
